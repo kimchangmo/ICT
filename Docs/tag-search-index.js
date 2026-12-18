@@ -1,0 +1,1 @@
+tagSearchIndex = [{"l":"This class is not for Run-Time but for making document","h":"class DocsComment","d":"Section","u":"DocsComment.html#this-class-is-not-for-run-time-but-for-making-document-heading"}];updateSearchResults();
